@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>podcast-player</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <h1 class="header__title">Podcast Player</h1>
+      <div class="search">
+        <form action="/search" class="search__form">
+          <input class="search__input" type="search" name="query" id="search__input">
+          <button class="search__button" type="submit">
+            <span class="search__button-icon"></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="main__container">
+      <h2 class="main__title">Best Podcasts</h2>
+      <div class="container__podcast-list"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container container">
+      <a href="https://github.com/ekat-code" class="footer__link" target="_blank">ekat-code</a>
+      <span class="footer__text">©2026</span>
+    </div>
+  </footer>
+  <script type="module" src="./js/script.js"></script>
+</body>
+</html>

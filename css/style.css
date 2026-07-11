@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-size: 18px;
+}
+
+a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #2067cf;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search__button{
+  width: 30px;
+  height: 30px;
+}
+
+.search__form {
+  display: flex;
+}
+
+.search__input {
+  width: 45vw;
+}
+
+.search__button-icon {
+  background-image: url('../img/magnifying-glass.svg');
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+}
+
+.footer {
+  margin-top: auto;
+}
+
+.footer__container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
