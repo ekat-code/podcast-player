@@ -43,6 +43,13 @@ a {
   height: 30px;
 }
 
+.container__podcast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  justify-items: center;
+  grid-gap: 20px;
+}
+
 .footer {
   margin-top: auto;
 }
